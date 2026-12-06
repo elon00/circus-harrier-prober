@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms circus_harrier_prober_reentrancy_blocked
+#print axioms circus_harrier_prober_underpaid_rejected
+#print axioms circus_harrier_prober_zero_owner_rejected
+#print axioms circus_harrier_prober_mint_preserves_cap
+#print axioms circus_harrier_prober_mint_conserves_supply_diff
+end LeanVerify
